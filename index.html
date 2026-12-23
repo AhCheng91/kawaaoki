@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kawaaoki — Independent AI &amp; Web3 privacy tools studio</title>
+  <meta name="description" content="Kawaaoki is an independent studio building open-source AI and Web3 privacy tools: confidential on-chain payroll, long-context developer agents, Solana risk analytics and LLM infrastructure." />
+  <meta name="theme-color" content="#0a0e13" />
+  <meta property="og:title" content="Kawaaoki — Independent AI &amp; Web3 privacy tools studio" />
+  <meta property="og:description" content="Open-source work in confidential on-chain finance, long-context AI agents and on-chain data tooling. Founded by Jace Reid (Jiancheng Zeng)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kawaaoki.cv/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0e13'/%3E%3Cpath d='M18 16v32M18 32l16-16M18 32l16 16' stroke='%237ce0b0' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='45' cy='21' r='4.5' fill='%23f2e8d5'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Kawaaoki home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28"><path d="M8 5v22M8 16l9-11M8 16l9 11" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="8" r="2.6" fill="#f2e8d5"/></svg>
+        </span>
+        <span class="brand-name">Kawaaoki</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#focus">Focus</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="mailto:jace@kawaaoki.cv">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow">Independent studio · AI &amp; Web3 privacy tools</p>
+      <h1>Software that keeps a secret<br /><em>and proves it worked.</em></h1>
+      <p class="lede">
+        Kawaaoki is an independent studio led by <strong>Jace Reid</strong> (Jiancheng Zeng),
+        building open-source tools for confidential on-chain finance, long-context AI agents,
+        and on-chain data analysis. Everything we ship is public, self-hostable, and verifiable.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">See the work</a>
+        <a class="btn btn-ghost" href="https://github.com/AhCheng91" target="_blank" rel="noopener">GitHub profile ↗</a>
+        <a class="btn btn-ghost" href="mailto:jace@kawaaoki.cv">jace@kawaaoki.cv</a>
+      </div>
+      <dl class="hero-facts">
+        <div><dt>Founded</dt><dd>2026</dd></div>
+        <div><dt>Based in</dt><dd>Guangdong, China</dd></div>
+        <div><dt>Public projects</dt><dd>8 repositories</dd></div>
+        <div><dt>Stage</dt><dd>Pre-revenue, open source</dd></div>
+      </dl>
+    </section>
+
+    <section id="work" class="section wrap">
+      <div class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Shipped in public.</h2>
+        <p class="section-note">Every project below links to its source repository. Live demos are static sites with no API keys or backend.</p>
+      </div>
+
+      <article class="feature-card">
+        <div class="feature-copy">
+          <div class="card-tags">
+            <span class="tag tag-live">Live on BSC Testnet</span>
+            <span class="tag">Zama FHEVM</span>
+            <span class="tag">Privacy</span>
+          </div>
+          <h3>ShadePay</h3>
+          <p class="card-sub">Confidential payroll &amp; selective income proofs on BNB Smart Chain</p>
+          <p>
+            An employer pays salaries on-chain with a real ERC-7984 confidential token (Zama <code>cUSDCMock</code>)
+            while every amount stays encrypted end-to-end as <code>euint64</code>. Employees can prove
+            “my monthly salary ≥ X” to a verifier as a one-bit public result without revealing the salary,
+            and an employer can selectively disclose a period total to an auditor — and nothing else.
+          </p>
+          <ul class="mono-list">
+            <li>15 / 15 local FHEVM tests passing</li>
+            <li>Deployed on BSC Testnet (chainId 97)</li>
+            <li>Static Vite + React + viem app; in-browser encryption via <code>@zama-fhe/sdk</code></li>
+          </ul>
+          <div class="card-links">
+            <a class="link-strong" href="https://ahcheng91.github.io/shadepay/" target="_blank" rel="noopener">Open live app ↗</a>
+            <a href="https://github.com/AhCheng91/shadepay" target="_blank" rel="noopener">Repository ↗</a>
+            <a href="https://testnet.bscscan.com/address/0x6e6399339048733581c87ee6c32767731e21b4d8" target="_blank" rel="noopener">Contract ↗</a>
+          </div>
+        </div>
+        <figure class="feature-shot">
+          <img src="assets/shadepay-hero.png" width="1440" height="900" loading="lazy" alt="Screenshot of the ShadePay web app showing its overview page and encrypted ledger" />
+          <figcaption>ShadePay — live overview reading contract state from BSC Testnet.</figcaption>
+        </figure>
+      </article>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-tags"><span class="tag">Long-context AI</span><span class="tag">Python</span></div>
+          <h3>Strata</h3>
+          <p class="card-sub">Git archaeology with a 4M-token memory</p>
+          <p>Reads a repository’s entire commit history, the current source tree and the failing tests in one request, then names the commit that broke the code, writes a patch and verifies it by running the repo’s own test suite.</p>
+          <div class="card-links"><a href="https://github.com/AhCheng91/strata" target="_blank" rel="noopener">Repository ↗</a></div>
+        </article>
+
+        <article class="card">
+          <div class="card-tags"><span class="tag">AI agents</span><span class="tag">Python</span></div>
+          <h3>minion-relay</h3>
+          <p class="card-sub">At-most-once tool ledger &amp; provider failover for agents</p>
+          <p>A reliability layer for OpenMinion agents: a persisted tool-call ledger that prevents duplicate side effects when a provider fails mid-call, with failover across model providers.</p>
+          <div class="card-links"><a href="https://github.com/AhCheng91/minion-relay" target="_blank" rel="noopener">Repository ↗</a></div>
+        </article>
+
+        <article class="card">
+          <div class="card-tags"><span class="tag">Solana</span><span class="tag">Risk guard</span><span class="tag">TypeScript</span></div>
+          <h3>SentinelGecko</h3>
+          <p class="card-sub">Pre-trade on-chain risk guard for Solana</p>
+          <p>Live new-pool sentinel with a weighted 0–100 guard and hard blocks, MCP tools for AI agents and wallet-native receipts. Data from CoinGecko API, Solana RPC and Jupiter.</p>
+          <div class="card-links"><a href="https://github.com/AhCheng91/sentinelgecko" target="_blank" rel="noopener">Repository ↗</a></div>
+        </article>
+
+        <article class="card">
+          <div class="card-tags"><span class="tag">Solana</span><span class="tag">Wallet analytics</span><span class="tag">JavaScript</span></div>
+          <h3>PocketPulse</h3>
+          <p class="card-sub">Plain-English weekly check-up for any Solana wallet</p>
+          <p>A one-page report of holdings, the 7-day story and real swap costs priced at the settle minute, in USD, CNY, EUR or GBP, with a shareable Blink receipt.</p>
+          <div class="card-links"><a href="https://github.com/AhCheng91/pocketpulse" target="_blank" rel="noopener">Repository ↗</a></div>
+        </article>
+
+        <article class="card">
+          <div class="card-tags"><span class="tag">Solana</span><span class="tag">DeFi</span><span class="tag">TypeScript</span></div>
+          <h3>RangeLedger</h3>
+          <p class="card-sub">Concentrated-liquidity LP planner and net-yield backtester</p>
+          <p>Plans Solana LP positions against CoinGecko on-chain data, verifies pools via Solana RPC, models Jupiter slippage, scans price ranges, runs stress tests and builds a Blink memo transaction.</p>
+          <div class="card-links"><a href="https://github.com/AhCheng91/rangeledger" target="_blank" rel="noopener">Repository ↗</a></div>
+        </article>
+
+        <article class="card">
+          <div class="card-tags"><span class="tag">Solana</span><span class="tag">Research</span><span class="tag">TypeScript</span></div>
+          <h3>PulseArchive</h3>
+          <p class="card-sub">Solana long-tail observatory</p>
+          <p>Tracks launchpad liquidity survival and narrative rotation across long-tail tokens, built on live CoinGecko Analyst API data.</p>
+          <div class="card-links"><a href="https://github.com/AhCheng91/pulsearchive" target="_blank" rel="noopener">Repository ↗</a></div>
+        </article>
+
+        <article class="card">
+          <div class="card-tags"><span class="tag">LLM infrastructure</span><span class="tag">JavaScript</span></div>
+          <h3>Free API Health Gateway</h3>
+          <p class="card-sub">Zero-dependency health probe, 429 cooldown &amp; failover gateway</p>
+          <p>A small gateway that probes free LLM API channels, cools down rate-limited upstreams and fails over to healthy channels — no framework, no dependencies.</p>
+          <div class="card-links"><a href="https://github.com/AhCheng91/free-api-health-gateway" target="_blank" rel="noopener">Repository ↗</a></div>
+        </article>
+
+        <article class="card card-cta">
+          <div class="card-tags"><span class="tag">Open source</span></div>
+          <h3>More on GitHub</h3>
+          <p class="card-sub">@AhCheng91</p>
+          <p>Public experiments, hackathon builds and developer tools — all source available on GitHub.</p>
+          <div class="card-links"><a class="link-strong" href="https://github.com/AhCheng91" target="_blank" rel="noopener">github.com/AhCheng91 ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="focus" class="section wrap focus">
+      <div class="section-head">
+        <p class="eyebrow">Focus</p>
+        <h2>Three problems we keep coming back to.</h2>
+      </div>
+      <div class="focus-grid">
+        <div class="focus-item">
+          <span class="focus-num">01</span>
+          <h3>Privacy-preserving on-chain finance</h3>
+          <p>Encrypted balances, selective disclosure and proofs that leak one bit instead of a salary. Built with Zama’s FHEVM on BNB Smart Chain.</p>
+        </div>
+        <div class="focus-item">
+          <span class="focus-num">02</span>
+          <h3>Long-context &amp; reliable AI agents</h3>
+          <p>Developer agents that read whole histories instead of summaries, and tool layers that stay at-most-once when providers fail.</p>
+        </div>
+        <div class="focus-item">
+          <span class="focus-num">03</span>
+          <h3>On-chain data tooling</h3>
+          <p>Practical Solana analytics for risk, LP planning and wallet reporting, assembled from public RPC and market data.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section wrap about">
+      <div class="about-copy">
+        <p class="eyebrow">About</p>
+        <h2>An independent studio, built in public.</h2>
+        <p>
+          Kawaaoki is the studio name of <strong>Jace Reid</strong> (Jiancheng Zeng), an independent
+          developer based in Guangdong, China. The studio builds and open-sources AI and Web3
+          tools, and enters public hackathons and bounty programs to fund that work.
+        </p>
+        <p>
+          There is no external funding and no revenue to report yet — the work below is what
+          exists today: real repositories, a live testnet deployment, and working demos.
+        </p>
+        <div class="about-links">
+          <a href="mailto:jace@kawaaoki.cv">jace@kawaaoki.cv</a>
+          <span class="dot">·</span>
+          <a href="https://github.com/AhCheng91" target="_blank" rel="noopener">GitHub @AhCheng91</a>
+          <span class="dot">·</span>
+          <a href="https://x.com/jaycee9178" target="_blank" rel="noopener">X @jaycee9178</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Kawaaoki · Independent AI &amp; Web3 privacy tools studio</p>
+      <p><a href="mailto:jace@kawaaoki.cv">jace@kawaaoki.cv</a></p>
+    </div>
+  </footer>
+</body>
+</html>
